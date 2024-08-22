@@ -36,7 +36,7 @@ On your local machine run `curl` with the list of files:
 $ time curl --silent --parallel --parallel-immediate --parallel-max 5 --config ~/Downloads/all_datasets.csv
 ```
 
-In my experience, the command takes ~70mn to run.
+In my experience, the command takes ~70mn to run on my M1Pro macbookpro.
 
 
 ## Additional information
