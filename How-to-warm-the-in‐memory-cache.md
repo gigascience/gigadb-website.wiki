@@ -48,3 +48,5 @@ The file `/home/centos/all_dataset_urls.sql`, already present on the server,  co
 
 Alternatively to the first part of the instructions, you can obtain the same CSV file by running the `select` part of the above query using DBeaver or PGAdmin desktop apps and use their exporting functionality, but be careful to not include the headers and quotes in the resulting file.
 
+In the second part of the instructions, the value of `--parallel-max` should not be high as that would negatively impact the experience of real users.
+
