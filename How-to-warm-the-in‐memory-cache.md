@@ -16,7 +16,7 @@ Log in as `centos` user with SSH to the bastion server, then export the database
 ```
 $ export $(cat db-env | xargs -L 1)
 ```
-Then create on the server the file listing all the urls to warm:
+Then create on the server the file listing all the urls to load in the cache:
 
 ```
 $ psql -U $PGUSER -d $PGDATABASE -h $PGHOST -p $PGPORT -af /home/centos/all_dataset_urls.sql  > /tmp/all_datasets.csv
