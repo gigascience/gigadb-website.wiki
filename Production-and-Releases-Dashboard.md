@@ -2,7 +2,7 @@
 
 | Role | Web site | Bastion | Files | Version | Region | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| Active | gigadb.org | bastion.gigadb.host | file.gigadb.host | v4.4.4 | ap-east-1 | UptimeRobot |
+| Active | gigadb.org | bastion.gigadb.host | file.gigadb.host | v4.4.5 | ap-east-1 | UptimeRobot |
 | Stand-by | alt-live.gigadb.host | bastion.alt-live.gigadb.host | files.alt-live.gigadb.host | v4.5-beta-with-alt-infra | ap-southeast-2 | UptimeRobot |
 
 ## Staging production
