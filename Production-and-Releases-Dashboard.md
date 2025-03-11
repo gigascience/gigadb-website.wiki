@@ -10,4 +10,4 @@
 | Role | Web site | Bastion | Files | Version | Region | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | Active | staging.gigadb.org | bastion-stg.gigadb.host | file.alt-staging.gigadb.host | v4.4.5 | ap-east-1 | UptimeRobot |
-| Stand-by | alt-staging.gigadb.host | bastion.alt-staging.gigadb.host | files.alt-staging.gigadb.host | v4.5-beta-with-alt-infra | ap-southeast-2 | UptimeRobot |
+| Stand-by | alt-staging.gigadb.host | bastion.alt-staging.gigadb.host | files.alt-staging.gigadb.host | [4.5.0-beta-20250310](https://raw.githubusercontent.com/gigascience/gigadb-website/develop/CHANGELOG.md) | ap-southeast-2 | UptimeRobot |
