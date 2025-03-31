@@ -12,6 +12,7 @@ Connect to AWS dashboard, and navigate to the S3 service, then to a bucket named
 After changing the sorting order to last-modified descending order, you will find
 a file named like`gigadb_gigascience-upstream-gigadb-website_live_YYYYMMDD.backup` near the top.
 
+where `YYYYMMDD` is a very recent date.
 
 ## 2. Terminate existing connections
 
