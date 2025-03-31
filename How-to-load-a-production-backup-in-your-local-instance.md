@@ -34,6 +34,8 @@ docker-compose run --rm test psql -h database -p 5432 -U gigadb postgres -c 'cre
 
 ## 4. Copy the downloaded production backup file in your gigadb checkout
 
+In your GigaDB git checkout, there is a `sql` directory, that's where the file can be copied to:
+
 ```
 cp ~/Downloads/gigadb_gigascience-upstream-gigadb-website_live_20250330.backup sql/
 ```
