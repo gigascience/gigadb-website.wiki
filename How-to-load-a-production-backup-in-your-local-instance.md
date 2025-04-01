@@ -7,7 +7,7 @@
 
 ## 1. Download recent production backup
 
-Connect to AWS dashboard, and navigate to the S3 service, then to a bucket named `gigadb-database-backups`. It shoudl be accessible in the URL [https://ap-east-1.console.aws.amazon.com/s3/buckets/gigadb-database-backups?region=ap-east-1](https://ap-east-1.console.aws.amazon.com/s3/buckets/gigadb-database-backups?region=ap-east-1)
+Connect to AWS dashboard, and navigate to the S3 service, then to a bucket named `gigadb-database-backups`. It should be accessible in the URL [https://ap-east-1.console.aws.amazon.com/s3/buckets/gigadb-database-backups?region=ap-east-1](https://ap-east-1.console.aws.amazon.com/s3/buckets/gigadb-database-backups?region=ap-east-1)
 
 After changing the sorting order to last-modified descending order, you will find
 a file named like`gigadb_gigascience-upstream-gigadb-website_live_YYYYMMDD.backup` near the top.
