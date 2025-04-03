@@ -17,7 +17,7 @@ where `YYYYMMDD` is a very recent date.
 ## 2. Terminate existing connections
 
 ```
-docker-compose run --rm test psql -h database -p 5432 -U gigadb postgres -c 'SELECT pg_terminate_backend(pg_stat_activity.pid) FROM pg_stat_activity WHERE pg_stat_activity.datname = \'gigadb\';'
+docker-compose run --rm test psql -h database -p 5432 -U gigadb -d postgres -c "SELECT pg_terminate_backend(pg_stat_activity.pid) FROM pg_stat_activity WHERE pg_stat_activity.datname = 'gigadb';"
 ```
 >Note: You will be asked for a password. You will find it in the `.secrets` file as the value of the `GIGADB_PASSWORD` variable.
 
